@@ -1,0 +1,1162 @@
+{
+  "id": "usa",
+  "name": "United States of America",
+  "type": "federal",
+  "description": "Federal republic comprising 50 states and one federal district",
+  "famous_for": "World's largest economy, democracy, cultural melting pot",
+  "population": 331000000,
+  "children": [
+    {
+      "id": "ca",
+      "name": "California",
+      "type": "state",
+      "description": "The Golden State, most populous US state",
+      "famous_for": "Hollywood, Silicon Valley, Golden Gate Bridge, Pacific Coast",
+      "population": 39538223,
+      "color": "#f59e0b",
+      "children": [
+        {
+          "id": "ca-la",
+          "name": "Los Angeles County",
+          "type": "county",
+          "description": "Most populous county in the United States",
+          "famous_for": "Entertainment industry, beaches, diverse culture, traffic",
+          "population": 10014009,
+          "children": [
+            { "id": "ca-la-la", "name": "Los Angeles", "type": "city", "incorporated": true, "description": "City of Angels, entertainment capital of the world", "famous_for": "Hollywood, Lakers, Dodgers, beaches, film industry", "population": 3898747 },
+            { "id": "ca-la-lb", "name": "Long Beach", "type": "city", "incorporated": true, "description": "Major port city and cultural hub", "famous_for": "Port of Long Beach, Aquarium of the Pacific, Queen Mary", "population": 466742 },
+            { "id": "ca-la-glendale", "name": "Glendale", "type": "city", "incorporated": true, "description": "City in the Verdugo Mountains foothills", "famous_for": "Brand Boulevard, Armenian cultural center, Forest Lawn cemetery", "population": 196543 },
+            { "id": "ca-la-santa-monica", "name": "Santa Monica", "type": "city", "incorporated": true, "description": "Beachside city famous for its pier", "famous_for": "Santa Monica Pier, Route 66 end point, 3rd Street Promenade", "population": 91577 },
+            { "id": "ca-la-pasadena", "name": "Pasadena", "type": "city", "incorporated": true, "description": "Home of the Rose Bowl and Caltech", "famous_for": "Tournament of Roses, Rose Bowl, Caltech, Jet Propulsion Laboratory", "population": 141371 },
+            { "id": "ca-la-malibu", "name": "Malibu", "type": "city", "incorporated": true, "description": "Luxury beachfront community", "famous_for": "Celebrity homes, pristine beaches, PCH scenic drive", "population": 12695 },
+            { "id": "ca-la-compton", "name": "Compton", "type": "city", "incorporated": true, "description": "Historic city in southern LA County", "famous_for": "Hip-hop culture birthplace, N.W.A, resilience and community", "population": 97559 },
+            { "id": "ca-la-east-la", "name": "East Los Angeles", "type": "city", "incorporated": false, "description": "Unincorporated community, heart of Latino culture", "famous_for": "Latino cultural hub, murals, East LA Classic high school rivalry", "population": 120000 }
+          ]
+        },
+        {
+          "id": "ca-sf",
+          "name": "San Francisco County",
+          "type": "county",
+          "description": "City and County of San Francisco — a consolidated city-county",
+          "famous_for": "Golden Gate Bridge, tech industry, cable cars, Alcatraz",
+          "population": 873965,
+          "children": [
+            { "id": "ca-sf-city", "name": "San Francisco", "type": "city", "incorporated": true, "description": "The City by the Bay — consolidated city-county", "famous_for": "Golden Gate Bridge, Fisherman's Wharf, Silicon Valley hub, LGBTQ+ history", "population": 873965 },
+            { "id": "ca-sf-treasure", "name": "Treasure Island", "type": "city", "incorporated": false, "description": "Artificial island in San Francisco Bay", "famous_for": "Former naval station, bay views, planned sustainable community", "population": 2000 }
+          ]
+        },
+        {
+          "id": "ca-scc",
+          "name": "Santa Clara County",
+          "type": "county",
+          "description": "Heart of Silicon Valley",
+          "famous_for": "Silicon Valley, tech giants, innovation hub of the world",
+          "population": 1927852,
+          "children": [
+            { "id": "ca-scc-sj", "name": "San Jose", "type": "city", "incorporated": true, "description": "Capital of Silicon Valley", "famous_for": "Tech industry, SAP Center, Winchester Mystery House, earthquakes", "population": 1013240 },
+            { "id": "ca-scc-sunnyvale", "name": "Sunnyvale", "type": "city", "incorporated": true, "description": "Central Silicon Valley city", "famous_for": "LinkedIn HQ, Yahoo HQ, aerospace history, Tech Museum", "population": 155805 },
+            { "id": "ca-scc-cupertino", "name": "Cupertino", "type": "city", "incorporated": true, "description": "Home of Apple Inc.", "famous_for": "Apple Park, Apple Campus, iPhone birthplace, tech campus tours", "population": 60170 },
+            { "id": "ca-scc-palo-alto", "name": "Palo Alto", "type": "city", "incorporated": true, "description": "Home of Stanford University", "famous_for": "Stanford University, venture capital hub, HP garage birthplace", "population": 68572 },
+            { "id": "ca-scc-mountain-view", "name": "Mountain View", "type": "city", "incorporated": true, "description": "Home of Google", "famous_for": "Googleplex, NASA Ames, Computer History Museum", "population": 82739 }
+          ]
+        },
+        {
+          "id": "ca-sd",
+          "name": "San Diego County",
+          "type": "county",
+          "description": "America's Finest City county",
+          "famous_for": "Military bases, beaches, San Diego Zoo, perfect weather",
+          "population": 3338330,
+          "children": [
+            { "id": "ca-sd-city", "name": "San Diego", "type": "city", "incorporated": true, "description": "America's Finest City", "famous_for": "San Diego Zoo, Balboa Park, Comic-Con, Pacific Fleet headquarters", "population": 1386932 },
+            { "id": "ca-sd-chula-vista", "name": "Chula Vista", "type": "city", "incorporated": true, "description": "Second-largest city in San Diego County", "famous_for": "Olympic Training Center, Otay Ranch, border culture", "population": 275487 },
+            { "id": "ca-sd-oceanside", "name": "Oceanside", "type": "city", "incorporated": true, "description": "Coastal city in North County San Diego", "famous_for": "California Surf Museum, Camp Pendleton, historic pier", "population": 175742 }
+          ]
+        },
+        {
+          "id": "ca-alameda",
+          "name": "Alameda County",
+          "type": "county",
+          "description": "East Bay county across from San Francisco",
+          "famous_for": "Oakland, Berkeley, East Bay culture, Port of Oakland",
+          "population": 1682353,
+          "children": [
+            { "id": "ca-alameda-oakland", "name": "Oakland", "type": "city", "incorporated": true, "description": "Diverse port city across the Bay from SF", "famous_for": "Golden State Warriors (former), port, Jack London Square, diversity", "population": 440646 },
+            { "id": "ca-alameda-berkeley", "name": "Berkeley", "type": "city", "incorporated": true, "description": "Home of UC Berkeley and progressive politics", "famous_for": "UC Berkeley, Free Speech Movement, Gourmet Ghetto, activism", "population": 124321 },
+            { "id": "ca-alameda-fremont", "name": "Fremont", "type": "city", "incorporated": true, "description": "Large East Bay city home to Tesla factory", "famous_for": "Tesla Gigafactory, NUMMI plant legacy, diverse community", "population": 230504 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ny",
+      "name": "New York",
+      "type": "state",
+      "description": "The Empire State",
+      "famous_for": "New York City, Niagara Falls, Wall Street, Statue of Liberty",
+      "population": 20201249,
+      "color": "#3b82f6",
+      "children": [
+        {
+          "id": "ny-nyc",
+          "name": "New York County (Manhattan)",
+          "type": "county",
+          "description": "The borough of Manhattan, cultural and financial center of the world",
+          "famous_for": "Times Square, Wall Street, Central Park, Broadway",
+          "population": 1629153,
+          "children": [
+            { "id": "ny-nyc-manhattan", "name": "New York City (Manhattan)", "type": "city", "incorporated": true, "description": "One of five NYC boroughs — the island at the heart of it all", "famous_for": "Empire State Building, Times Square, Wall Street, Broadway, MoMA", "population": 1629153 },
+            { "id": "ny-nyc-financial", "name": "Financial District", "type": "city", "incorporated": false, "description": "Neighborhood housing NYSE and global finance", "famous_for": "NYSE, Charging Bull, 9/11 Memorial, One World Trade Center", "population": 61000 }
+          ]
+        },
+        {
+          "id": "ny-kings",
+          "name": "Kings County (Brooklyn)",
+          "type": "county",
+          "description": "Brooklyn — most populous NYC borough",
+          "famous_for": "Brooklyn Bridge, Coney Island, hipster culture, Barclays Center",
+          "population": 2559903,
+          "children": [
+            { "id": "ny-kings-brooklyn", "name": "Brooklyn", "type": "city", "incorporated": true, "description": "The trendiest borough of New York City", "famous_for": "Brooklyn Bridge, Coney Island, DUMBO, Barclays Center, artisan culture", "population": 2559903 },
+            { "id": "ny-kings-williamsburg", "name": "Williamsburg", "type": "city", "incorporated": false, "description": "Iconic hipster neighborhood in Brooklyn", "famous_for": "Art scene, craft breweries, live music, rooftop bars, Bedford Ave", "population": 150000 },
+            { "id": "ny-kings-coney", "name": "Coney Island", "type": "city", "incorporated": false, "description": "Historic beachfront amusement district", "famous_for": "Nathan's Hot Dogs, Cyclone roller coaster, boardwalk, beaches", "population": 60000 }
+          ]
+        },
+        {
+          "id": "ny-queens",
+          "name": "Queens County",
+          "type": "county",
+          "description": "Most ethnically diverse urban area on Earth",
+          "famous_for": "JFK Airport, Flushing Meadows, US Open tennis, diversity",
+          "population": 2253858,
+          "children": [
+            { "id": "ny-queens-city", "name": "Queens", "type": "city", "incorporated": true, "description": "Most diverse borough of New York City", "famous_for": "JFK Airport, US Open, Flushing Chinatown, Mets stadium", "population": 2253858 },
+            { "id": "ny-queens-flushing", "name": "Flushing", "type": "city", "incorporated": false, "description": "Major Chinatown and Asian cultural hub", "famous_for": "Largest Chinatown outside Asia, dim sum, Flushing Meadows Park", "population": 72000 },
+            { "id": "ny-queens-astoria", "name": "Astoria", "type": "city", "incorporated": false, "description": "Vibrant neighborhood with Greek heritage", "famous_for": "Greek community, Museum of the Moving Image, diverse dining", "population": 78000 }
+          ]
+        },
+        {
+          "id": "ny-bronx",
+          "name": "Bronx County",
+          "type": "county",
+          "description": "The Bronx — birthplace of hip-hop",
+          "famous_for": "Yankee Stadium, Bronx Zoo, birthplace of hip-hop, Arthur Avenue",
+          "population": 1472654,
+          "children": [
+            { "id": "ny-bronx-city", "name": "The Bronx", "type": "city", "incorporated": true, "description": "The only NYC borough on the US mainland", "famous_for": "Yankee Stadium, Bronx Zoo, hip-hop birthplace, New York Botanical Garden", "population": 1472654 },
+            { "id": "ny-bronx-arthur", "name": "Arthur Avenue (Belmont)", "type": "city", "incorporated": false, "description": "The real Little Italy of NYC", "famous_for": "Authentic Italian food, butchers, bakeries, Arthur Avenue market", "population": 50000 }
+          ]
+        },
+        {
+          "id": "ny-westchester",
+          "name": "Westchester County",
+          "type": "county",
+          "description": "Suburban county north of NYC",
+          "famous_for": "Wealthy suburbs, White Plains, historic estates, Metro-North rail",
+          "population": 1004457,
+          "children": [
+            { "id": "ny-westchester-yonkers", "name": "Yonkers", "type": "city", "incorporated": true, "description": "Largest city in Westchester County", "famous_for": "Hudson River views, Empire City Casino, historic Untermyer Gardens", "population": 211569 },
+            { "id": "ny-westchester-white-plains", "name": "White Plains", "type": "city", "incorporated": true, "description": "County seat and regional business hub", "famous_for": "Galleria mall, Battle of White Plains history, suburban commerce", "population": 58109 },
+            { "id": "ny-westchester-new-rochelle", "name": "New Rochelle", "type": "city", "incorporated": true, "description": "Coastal city on Long Island Sound", "famous_for": "College of New Rochelle, Sound Shore, diverse community", "population": 79726 }
+          ]
+        },
+        {
+          "id": "ny-erie",
+          "name": "Erie County",
+          "type": "county",
+          "description": "Western New York county on Lake Erie",
+          "famous_for": "Buffalo, Niagara Falls proximity, Buffalo wings, Bills fans",
+          "population": 954236,
+          "children": [
+            { "id": "ny-erie-buffalo", "name": "Buffalo", "type": "city", "incorporated": true, "description": "City of Good Neighbors on Lake Erie", "famous_for": "Buffalo wings, Niagara Falls, Buffalo Bills, Art Deco architecture", "population": 278349 },
+            { "id": "ny-erie-cheektowaga", "name": "Cheektowaga", "type": "city", "incorporated": false, "description": "Unincorporated suburb of Buffalo", "famous_for": "Buffalo Niagara International Airport, suburban shopping", "population": 87018 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tx",
+      "name": "Texas",
+      "type": "state",
+      "description": "The Lone Star State — second largest state by area and population",
+      "famous_for": "Space Center Houston, rodeos, oil industry, BBQ, cowboy culture",
+      "population": 29145505,
+      "color": "#ef4444",
+      "children": [
+        {
+          "id": "tx-harris",
+          "name": "Harris County",
+          "type": "county",
+          "description": "Most populous county in Texas, home of Houston",
+          "famous_for": "Houston, NASA Johnson Space Center, energy capital, medical center",
+          "population": 4713325,
+          "children": [
+            { "id": "tx-harris-houston", "name": "Houston", "type": "city", "incorporated": true, "description": "Space City — fourth largest city in the US", "famous_for": "NASA Johnson Space Center, Texas Medical Center, Astros, energy industry", "population": 2304580 },
+            { "id": "tx-harris-pasadena", "name": "Pasadena", "type": "city", "incorporated": true, "description": "Industrial city east of Houston", "famous_for": "Strawberry Festival, petrochemical industry, Ship Channel", "population": 151950 },
+            { "id": "tx-harris-baytown", "name": "Baytown", "type": "city", "incorporated": true, "description": "Port city on Galveston Bay", "famous_for": "ExxonMobil refinery, San Jacinto Monument proximity, fishing", "population": 83701 },
+            { "id": "tx-harris-katy", "name": "Katy", "type": "city", "incorporated": true, "description": "Fast-growing western suburb of Houston", "famous_for": "Katy Mills Mall, suburban growth, great schools district", "population": 21894 }
+          ]
+        },
+        {
+          "id": "tx-dallas",
+          "name": "Dallas County",
+          "type": "county",
+          "description": "Major metroplex county in North Texas",
+          "famous_for": "Dallas Cowboys, JFK assassination site, financial center, Big D",
+          "population": 2613539,
+          "children": [
+            { "id": "tx-dallas-city", "name": "Dallas", "type": "city", "incorporated": true, "description": "Big D — major financial and cultural center", "famous_for": "Cowboys, Dealey Plaza, Arts District, State Fair of Texas", "population": 1304379 },
+            { "id": "tx-dallas-irving", "name": "Irving", "type": "city", "incorporated": true, "description": "City between Dallas and Fort Worth", "famous_for": "DFW Airport, former Cowboys Stadium, Las Colinas urban center", "population": 256684 },
+            { "id": "tx-dallas-garland", "name": "Garland", "type": "city", "incorporated": true, "description": "Suburban city northeast of Dallas", "famous_for": "Firewheel Town Center, diverse Asian community, manufacturing hub", "population": 246018 },
+            { "id": "tx-dallas-mesquite", "name": "Mesquite", "type": "city", "incorporated": true, "description": "Rodeo capital of Texas", "famous_for": "Mesquite Rodeo, Resistol Arena, Skyline High School football", "population": 143489 }
+          ]
+        },
+        {
+          "id": "tx-travis",
+          "name": "Travis County",
+          "type": "county",
+          "description": "Home of the Texas state capital",
+          "famous_for": "Austin, SXSW, University of Texas, live music capital of the world",
+          "population": 1290188,
+          "children": [
+            { "id": "tx-travis-austin", "name": "Austin", "type": "city", "incorporated": true, "description": "Keep Austin Weird — live music capital of the world", "famous_for": "SXSW, University of Texas, 6th Street music scene, tech boom, ACL Festival", "population": 978908 },
+            { "id": "tx-travis-pflugerville", "name": "Pflugerville", "type": "city", "incorporated": true, "description": "Rapidly growing Austin suburb", "famous_for": "Pflugerville Lake, fast suburban growth, affordability near Austin", "population": 67925 },
+            { "id": "tx-travis-rollingwood", "name": "Rollingwood", "type": "city", "incorporated": true, "description": "Small affluent enclave in Austin metro", "famous_for": "High property values, surrounded entirely by Austin", "population": 1450 }
+          ]
+        },
+        {
+          "id": "tx-bexar",
+          "name": "Bexar County",
+          "type": "county",
+          "description": "South Texas county home to San Antonio",
+          "famous_for": "The Alamo, River Walk, military installations, fiesta culture",
+          "population": 2009324,
+          "children": [
+            { "id": "tx-bexar-sa", "name": "San Antonio", "type": "city", "incorporated": true, "description": "Remember the Alamo! — seventh largest US city", "famous_for": "The Alamo, River Walk, Spurs, SeaWorld, USAA headquarters", "population": 1434625 },
+            { "id": "tx-bexar-converse", "name": "Converse", "type": "city", "incorporated": true, "description": "Suburban city northeast of San Antonio", "famous_for": "Fort Sam Houston proximity, military community, suburban growth", "population": 30208 }
+          ]
+        },
+        {
+          "id": "tx-tarrant",
+          "name": "Tarrant County",
+          "type": "county",
+          "description": "DFW metroplex county home to Fort Worth",
+          "famous_for": "Fort Worth Stockyards, Cowboys country, cultural arts district",
+          "population": 2110640,
+          "children": [
+            { "id": "tx-tarrant-fw", "name": "Fort Worth", "type": "city", "incorporated": true, "description": "Where the West begins — Cowtown", "famous_for": "Fort Worth Stockyards, Kimbell Art Museum, Bass Performance Hall, rodeos", "population": 927720 },
+            { "id": "tx-tarrant-arlington", "name": "Arlington", "type": "city", "incorporated": true, "description": "Entertainment hub between Dallas and Fort Worth", "famous_for": "AT&T Stadium (Cowboys), Globe Life Field (Rangers), Six Flags, UTA", "population": 398112 },
+            { "id": "tx-tarrant-grand-prairie", "name": "Grand Prairie", "type": "city", "incorporated": true, "description": "City straddling Dallas and Tarrant counties", "famous_for": "Epic Waters Indoor Waterpark, Lone Star Park, diverse community", "population": 196100 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wa",
+      "name": "Washington",
+      "type": "state",
+      "description": "The Evergreen State in the Pacific Northwest",
+      "famous_for": "Microsoft, Amazon, Boeing, Mount Rainier, coffee culture, Starbucks",
+      "population": 7705281,
+      "color": "#10b981",
+      "children": [
+        {
+          "id": "wa-king",
+          "name": "King County",
+          "type": "county",
+          "description": "Most populous county in Washington State",
+          "famous_for": "Seattle, Amazon, Microsoft, Boeing, coffee culture",
+          "population": 2269675,
+          "children": [
+            { "id": "wa-king-seattle", "name": "Seattle", "type": "city", "incorporated": true, "description": "The Emerald City — Pacific Northwest tech and culture hub", "famous_for": "Space Needle, Amazon HQ, Pike Place Market, Boeing, Starbucks origin, rain", "population": 737255 },
+            { "id": "wa-king-bellevue", "name": "Bellevue", "type": "city", "incorporated": true, "description": "East side tech hub across Lake Washington", "famous_for": "Microsoft adjacency, Bellevue Square mall, tech companies, growth", "population": 151854 },
+            { "id": "wa-king-kirkland", "name": "Kirkland", "type": "city", "incorporated": true, "description": "Waterfront city on Lake Washington", "famous_for": "Google campus, lakefront parks, former NFL team training, boutique shops", "population": 92175 },
+            { "id": "wa-king-redmond", "name": "Redmond", "type": "city", "incorporated": true, "description": "Bicycle capital and home of Microsoft", "famous_for": "Microsoft HQ campus, Redmond Town Center, cycling trails", "population": 69380 },
+            { "id": "wa-king-renton", "name": "Renton", "type": "city", "incorporated": true, "description": "City south of Seattle home to Boeing", "famous_for": "Boeing 737 assembly, Jimi Hendrix birthplace, IKEA US HQ", "population": 106785 },
+            { "id": "wa-king-auburn", "name": "Auburn", "type": "city", "incorporated": true, "description": "City in the Green River Valley", "famous_for": "SuperMall, horseracing history, manufacturing hub", "population": 84268 }
+          ]
+        },
+        {
+          "id": "wa-pierce",
+          "name": "Pierce County",
+          "type": "county",
+          "description": "South Puget Sound county with Mount Rainier views",
+          "famous_for": "Tacoma, Joint Base Lewis-McChord, Mount Rainier gateway",
+          "population": 921130,
+          "children": [
+            { "id": "wa-pierce-tacoma", "name": "Tacoma", "type": "city", "incorporated": true, "description": "City of Destiny on Commencement Bay", "famous_for": "Museum of Glass, Chihuly glass art, Port of Tacoma, Tacoma Narrows Bridge", "population": 219346 },
+            { "id": "wa-pierce-lakewood", "name": "Lakewood", "type": "city", "incorporated": true, "description": "Military community near JBLM", "famous_for": "Joint Base Lewis-McChord adjacency, Fort Steilacoom Park", "population": 67037 }
+          ]
+        },
+        {
+          "id": "wa-snohomish",
+          "name": "Snohomish County",
+          "type": "county",
+          "description": "North Puget Sound county with Boeing presence",
+          "famous_for": "Boeing Everett factory, Mukilteo, scenic waterways",
+          "population": 827957,
+          "children": [
+            { "id": "wa-snohomish-everett", "name": "Everett", "type": "city", "incorporated": true, "description": "Industrial port city home to world's largest building", "famous_for": "Boeing 747 Everett factory (world's largest building by volume), Naval Station", "population": 112024 },
+            { "id": "wa-snohomish-marysville", "name": "Marysville", "type": "city", "incorporated": true, "description": "Fast-growing city north of Everett", "famous_for": "Strawberry Festival, Tulalip Tribes casino, suburban expansion", "population": 68700 }
+          ]
+        },
+        {
+          "id": "wa-spokane",
+          "name": "Spokane County",
+          "type": "county",
+          "description": "Eastern Washington's largest county",
+          "famous_for": "Spokane, Expo 74, inland empire, outdoor recreation",
+          "population": 522798,
+          "children": [
+            { "id": "wa-spokane-city", "name": "Spokane", "type": "city", "incorporated": true, "description": "Lilac City and hub of the Inland Northwest", "famous_for": "Riverfront Park, Expo 74 legacy, Gonzaga University, Lilac Festival", "population": 228989 },
+            { "id": "wa-spokane-valley", "name": "Spokane Valley", "type": "city", "incorporated": true, "description": "Eastern suburb of Spokane", "famous_for": "CenterPlace Regional Event Center, Spokane River, commercial corridor", "population": 102976 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fl",
+      "name": "Florida",
+      "type": "state",
+      "description": "The Sunshine State",
+      "famous_for": "Disney World, Miami Beach, Everglades, space launches",
+      "population": 21538187,
+      "color": "#f97316",
+      "children": [
+        {
+          "id": "fl-miami-dade",
+          "name": "Miami-Dade County",
+          "type": "county",
+          "description": "Southernmost major US metro area",
+          "famous_for": "Miami Beach, Latin culture, Art Deco district, international trade",
+          "population": 2701767,
+          "children": [
+            { "id": "fl-miami-city", "name": "Miami", "type": "city", "incorporated": true, "description": "Magic City — gateway to the Americas", "famous_for": "Art Basel, Calle Ocho, Brickell finance district, beaches, nightlife", "population": 467963 },
+            { "id": "fl-miami-beach", "name": "Miami Beach", "type": "city", "incorporated": true, "description": "Barrier island city with iconic Art Deco architecture", "famous_for": "South Beach, Art Deco Historic District, Ocean Drive, celebrity scene", "population": 82890 },
+            { "id": "fl-miami-hialeah", "name": "Hialeah", "type": "city", "incorporated": true, "description": "Largest Cuban-American community in the world", "famous_for": "Cuban culture, Hialeah Park Racing, largest Cuban diaspora outside Cuba", "population": 233339 }
+          ]
+        },
+        {
+          "id": "fl-orange",
+          "name": "Orange County",
+          "type": "county",
+          "description": "Theme park capital of the world",
+          "famous_for": "Walt Disney World, Universal Studios, Orlando tourism",
+          "population": 1393452,
+          "children": [
+            { "id": "fl-orange-orlando", "name": "Orlando", "type": "city", "incorporated": true, "description": "Theme park capital of the world", "famous_for": "Walt Disney World, Universal Studios, SeaWorld, convention center", "population": 307573 },
+            { "id": "fl-orange-kissimmee", "name": "Kissimmee", "type": "city", "incorporated": true, "description": "Gateway to Disney", "famous_for": "Disney proximity, Gaylord Palms, Osceola County fairgrounds", "population": 77354 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "il",
+      "name": "Illinois",
+      "type": "state",
+      "description": "The Prairie State",
+      "famous_for": "Chicago, deep dish pizza, blues music, Lake Michigan shoreline",
+      "population": 12812508,
+      "color": "#8b5cf6",
+      "children": [
+        {
+          "id": "il-cook",
+          "name": "Cook County",
+          "type": "county",
+          "description": "Second most populous US county",
+          "famous_for": "Chicago, lakefront, Blues Brothers, deep dish pizza, wind",
+          "population": 5275541,
+          "children": [
+            { "id": "il-cook-chicago", "name": "Chicago", "type": "city", "incorporated": true, "description": "The Windy City — third largest US city", "famous_for": "Willis Tower, Millennium Park, deep dish pizza, blues, Chicago Bulls, Cubs", "population": 2696555 },
+            { "id": "il-cook-evanston", "name": "Evanston", "type": "city", "incorporated": true, "description": "Northwestern University's home city", "famous_for": "Northwestern University, lakefront, prohibition history, arts scene", "population": 77999 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pa",
+      "name": "Pennsylvania",
+      "type": "state",
+      "description": "The Keystone State",
+      "famous_for": "Philadelphia, Liberty Bell, Pittsburgh steel, Amish country, cheesesteak",
+      "population": 13002700,
+      "color": "#ec4899",
+      "children": [
+        {
+          "id": "pa-philadelphia",
+          "name": "Philadelphia County",
+          "type": "county",
+          "description": "Birthplace of American democracy",
+          "famous_for": "Liberty Bell, Independence Hall, cheesesteak, Rocky steps",
+          "population": 1603797,
+          "children": [
+            { "id": "pa-philadelphia-city", "name": "Philadelphia", "type": "city", "incorporated": true, "description": "City of Brotherly Love — birthplace of the USA", "famous_for": "Liberty Bell, Independence Hall, cheesesteaks, Rocky, Art Museum steps", "population": 1603797 }
+          ]
+        },
+        {
+          "id": "pa-allegheny",
+          "name": "Allegheny County",
+          "type": "county",
+          "description": "Western Pennsylvania county at three rivers confluence",
+          "famous_for": "Pittsburgh, steel legacy, Steelers, Carnegie museums",
+          "population": 1218380,
+          "children": [
+            { "id": "pa-allegheny-pittsburgh", "name": "Pittsburgh", "type": "city", "incorporated": true, "description": "The Steel City — most livable city in America", "famous_for": "Steelers, Penguins, Carnegie libraries, bridges, pierogies, Andy Warhol Museum", "population": 302971 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oh",
+      "name": "Ohio",
+      "type": "state",
+      "description": "The Buckeye State",
+      "famous_for": "Rock and Roll Hall of Fame, NASA astronauts, Cedar Point, football",
+      "population": 11799448,
+      "color": "#06b6d4",
+      "children": [
+        {
+          "id": "oh-cuyahoga",
+          "name": "Cuyahoga County",
+          "type": "county",
+          "description": "Northeast Ohio county on Lake Erie",
+          "famous_for": "Cleveland, Rock and Roll Hall of Fame, Cavaliers, river that caught fire",
+          "population": 1264817,
+          "children": [
+            { "id": "oh-cuyahoga-cleveland", "name": "Cleveland", "type": "city", "incorporated": true, "description": "Rock and Roll Hall of Fame city on Lake Erie", "famous_for": "Rock & Roll Hall of Fame, Cleveland Cavaliers, Browns, Great Lakes Museum", "population": 372624 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "az",
+      "name": "Arizona",
+      "type": "state",
+      "description": "The Grand Canyon State",
+      "famous_for": "Grand Canyon, Sedona red rocks, Phoenix heat, Sonoran Desert",
+      "population": 7151502,
+      "color": "#d97706",
+      "children": [
+        {
+          "id": "az-maricopa",
+          "name": "Maricopa County",
+          "type": "county",
+          "description": "Fastest-growing large county in the US",
+          "famous_for": "Phoenix metro, desert landscape, Cardinals, Suns, spring training",
+          "population": 4420568,
+          "children": [
+            { "id": "az-maricopa-phoenix", "name": "Phoenix", "type": "city", "incorporated": true, "description": "Valley of the Sun — fifth largest US city", "famous_for": "Desert Botanical Garden, Cardinals, Suns, spring training capital", "population": 1608139 },
+            { "id": "az-maricopa-scottsdale", "name": "Scottsdale", "type": "city", "incorporated": true, "description": "The West's Most Western Town", "famous_for": "Old Town, luxury resorts, spring training, Frank Lloyd Wright's Taliesin West", "population": 258069 },
+            { "id": "az-maricopa-tempe", "name": "Tempe", "type": "city", "incorporated": true, "description": "Home of Arizona State University", "famous_for": "ASU, Tempe Town Lake, Mill Avenue district, Sun Devils football", "population": 195805 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ga",
+      "name": "Georgia",
+      "type": "state",
+      "description": "The Peach State",
+      "famous_for": "Atlanta, Coca-Cola HQ, CNN, peaches, Martin Luther King Jr.",
+      "population": 10711908,
+      "color": "#84cc16",
+      "children": [
+        {
+          "id": "ga-fulton",
+          "name": "Fulton County",
+          "type": "county",
+          "description": "Most populous county in Georgia",
+          "famous_for": "Atlanta, Coca-Cola, CNN, Hartsfield-Jackson Airport",
+          "population": 1066710,
+          "children": [
+            { "id": "ga-fulton-atlanta", "name": "Atlanta", "type": "city", "incorporated": true, "description": "Capital of the New South", "famous_for": "Coca-Cola World HQ, CNN Center, Hartsfield-Jackson Airport, Braves, Falcons", "population": 498715 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nc",
+      "name": "North Carolina",
+      "type": "state",
+      "description": "The Tar Heel State",
+      "famous_for": "Research Triangle, Outer Banks, Smoky Mountains, first flight at Kitty Hawk",
+      "population": 10439388,
+      "color": "#7c3aed",
+      "children": [
+        {
+          "id": "nc-mecklenburg",
+          "name": "Mecklenburg County",
+          "type": "county",
+          "description": "Most populous county in North Carolina",
+          "famous_for": "Charlotte, NASCAR Hall of Fame, banking hub, Hornets",
+          "population": 1115482,
+          "children": [
+            { "id": "nc-mecklenburg-charlotte", "name": "Charlotte", "type": "city", "incorporated": true, "description": "Queen City — major banking and financial center", "famous_for": "Bank of America HQ, NASCAR Hall of Fame, Hornets, Panthers, US National Whitewater Center", "population": 879709 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mi",
+      "name": "Michigan",
+      "type": "state",
+      "description": "The Great Lakes State",
+      "famous_for": "Detroit automotive industry, Motown music, Great Lakes, Upper Peninsula",
+      "population": 10077331,
+      "color": "#0891b2",
+      "children": [
+        {
+          "id": "mi-wayne",
+          "name": "Wayne County",
+          "type": "county",
+          "description": "Most populous Michigan county, Motor City home",
+          "famous_for": "Detroit, automotive industry, Motown, Renaissance Center",
+          "population": 1793561,
+          "children": [
+            { "id": "mi-wayne-detroit", "name": "Detroit", "type": "city", "incorporated": true, "description": "Motor City — birthplace of American automobile industry", "famous_for": "Ford, GM, Chrysler, Motown Records, Detroit Institute of Arts, comeback story", "population": 639111 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nv",
+      "name": "Nevada",
+      "type": "state",
+      "description": "The Silver State",
+      "famous_for": "Las Vegas Strip, gambling, Hoover Dam, Area 51, legal gambling",
+      "population": 3104614,
+      "color": "#f43f5e",
+      "children": [
+        {
+          "id": "nv-clark",
+          "name": "Clark County",
+          "type": "county",
+          "description": "Home to the Las Vegas Strip",
+          "famous_for": "Las Vegas, gambling, entertainment, shows, Hoover Dam",
+          "population": 2266715,
+          "children": [
+            { "id": "nv-clark-lv", "name": "Las Vegas", "type": "city", "incorporated": true, "description": "Entertainment capital of the world", "famous_for": "The Strip, casinos, magic shows, Raiders, Golden Knights, neon lights", "population": 641903 },
+            { "id": "nv-clark-henderson", "name": "Henderson", "type": "city", "incorporated": true, "description": "Family-friendly suburb of Las Vegas", "famous_for": "Water Street District, Lake Mead access, fastest-growing US cities list", "population": 320189 },
+            { "id": "nv-clark-paradise", "name": "Paradise", "type": "city", "incorporated": false, "description": "Unincorporated community housing most of the Strip", "famous_for": "Las Vegas Strip hotels, Harry Reid Airport, MGM Grand, Bellagio — all technically not in Las Vegas city", "population": 223167 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "co",
+      "name": "Colorado",
+      "type": "state",
+      "description": "The Centennial State",
+      "famous_for": "Rocky Mountains, skiing, outdoor recreation, legal cannabis",
+      "population": 5773714,
+      "color": "#059669",
+      "children": [
+        {
+          "id": "co-denver",
+          "name": "Denver County",
+          "type": "county",
+          "description": "Mile High City consolidated county",
+          "famous_for": "Denver Broncos, 5280 ft elevation, skiing gateway, craft beer capital",
+          "population": 715522,
+          "children": [
+            { "id": "co-denver-city", "name": "Denver", "type": "city", "incorporated": true, "description": "Mile High City — gateway to the Rockies", "famous_for": "Red Rocks Amphitheatre, Broncos, Rockies, 5280 ft altitude, craft beer scene", "population": 715522 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma",
+      "name": "Massachusetts",
+      "type": "state",
+      "description": "The Bay State",
+      "famous_for": "Harvard, MIT, Boston Marathon, Plymouth Rock, Patriots",
+      "population": 7029917,
+      "color": "#2563eb",
+      "children": [
+        {
+          "id": "ma-suffolk",
+          "name": "Suffolk County",
+          "type": "county",
+          "description": "Most densely populated Massachusetts county",
+          "famous_for": "Boston, Harvard, MIT, Fenway Park, seafood, history",
+          "population": 803907,
+          "children": [
+            { "id": "ma-suffolk-boston", "name": "Boston", "type": "city", "incorporated": true, "description": "The Cradle of Liberty — oldest major US city", "famous_for": "Harvard, MIT, Fenway Park, Boston Marathon, Freedom Trail, clam chowder", "population": 675647 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tn",
+      "name": "Tennessee",
+      "type": "state",
+      "description": "The Volunteer State",
+      "famous_for": "Nashville country music, Memphis blues, Graceland, Jack Daniel's distillery",
+      "population": 6910840,
+      "color": "#b45309",
+      "children": [
+        {
+          "id": "tn-davidson",
+          "name": "Davidson County",
+          "type": "county",
+          "description": "Consolidated Nashville-Davidson metro",
+          "famous_for": "Music Row, Grand Ole Opry, country music capital of the world",
+          "population": 715884,
+          "children": [
+            { "id": "tn-davidson-nashville", "name": "Nashville", "type": "city", "incorporated": true, "description": "Music City USA — country music capital", "famous_for": "Grand Ole Opry, Music Row, Lower Broadway honky-tonks, Tennessee Titans, Predators", "population": 689447 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "or",
+      "name": "Oregon",
+      "type": "state",
+      "description": "The Beaver State",
+      "famous_for": "Portland weirdness, Crater Lake, Nike headquarters, Powell's Books",
+      "population": 4237256,
+      "color": "#16a34a",
+      "children": [
+        {
+          "id": "or-multnomah",
+          "name": "Multnomah County",
+          "type": "county",
+          "description": "Most populous Oregon county",
+          "famous_for": "Portland, keep Portland weird, craft beer, Nike, Powell's Books",
+          "population": 815428,
+          "children": [
+            { "id": "or-multnomah-portland", "name": "Portland", "type": "city", "incorporated": true, "description": "Keep Portland Weird — City of Roses", "famous_for": "Powell's Books, Voodoo Doughnut, craft beer scene, Nike HQ nearby, Portland Trail Blazers", "population": 652503 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mn",
+      "name": "Minnesota",
+      "type": "state",
+      "description": "The Land of 10,000 Lakes",
+      "famous_for": "Mall of America, Prince, Minneapolis lakes, Boundary Waters, Vikings",
+      "population": 5706494,
+      "color": "#9333ea",
+      "children": [
+        {
+          "id": "mn-hennepin",
+          "name": "Hennepin County",
+          "type": "county",
+          "description": "Most populous Minnesota county",
+          "famous_for": "Minneapolis, Mall of America proximity, Prince, Minnesota Twins",
+          "population": 1281565,
+          "children": [
+            { "id": "mn-hennepin-minneapolis", "name": "Minneapolis", "type": "city", "incorporated": true, "description": "City of Lakes and twin to St. Paul", "famous_for": "Prince's First Avenue, Minneapolis Sculpture Garden, Twins, Vikings, chain of lakes", "population": 429606 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mo",
+      "name": "Missouri",
+      "type": "state",
+      "description": "The Show Me State",
+      "famous_for": "Gateway Arch, Kansas City BBQ, Mark Twain, Cardinals, jazz",
+      "population": 6154913,
+      "color": "#dc2626",
+      "children": [
+        {
+          "id": "mo-stlouis",
+          "name": "St. Louis County",
+          "type": "county",
+          "description": "Largest Missouri county by population",
+          "famous_for": "Gateway Arch, Cardinals, Budweiser brewery, blues music roots",
+          "population": 1004125,
+          "children": [
+            { "id": "mo-stlouis-city", "name": "St. Louis", "type": "city", "incorporated": true, "description": "Gateway to the West — independent city not in any county", "famous_for": "Gateway Arch, Cardinals, Budweiser Brewery, Forest Park, Chuck Berry birthplace", "population": 301578 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wi",
+      "name": "Wisconsin",
+      "type": "state",
+      "description": "The Badger State",
+      "famous_for": "Cheese, Green Bay Packers, brewing, University of Wisconsin, Door County",
+      "population": 5893718,
+      "color": "#ca8a04",
+      "children": [
+        {
+          "id": "wi-milwaukee",
+          "name": "Milwaukee County",
+          "type": "county",
+          "description": "Most populous Wisconsin county on Lake Michigan",
+          "famous_for": "Harley-Davidson, Miller Brewing, Brewers, Bucks, bratwurst",
+          "population": 939489,
+          "children": [
+            { "id": "wi-milwaukee-city", "name": "Milwaukee", "type": "city", "incorporated": true, "description": "Brew City on Lake Michigan", "famous_for": "Harley-Davidson Museum, Milwaukee Brewers, Bucks, Miller Brewing, bratwurst festivals", "population": 577222 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "md",
+      "name": "Maryland",
+      "type": "state",
+      "description": "The Old Line State",
+      "famous_for": "Chesapeake Bay crabs, Baltimore harbor, NASA Goddard, Johns Hopkins",
+      "population": 6177224,
+      "color": "#f59e0b",
+      "children": [
+        {
+          "id": "md-baltimore",
+          "name": "Baltimore City",
+          "type": "county",
+          "description": "Independent city serving as its own county",
+          "famous_for": "Chesapeake Bay blue crabs, Inner Harbor, Johns Hopkins, Orioles, Ravens",
+          "population": 585708,
+          "children": [
+            { "id": "md-baltimore-city", "name": "Baltimore", "type": "city", "incorporated": true, "description": "Charm City on the Chesapeake", "famous_for": "Chesapeake Bay crab cakes, Inner Harbor, Johns Hopkins Hospital, Orioles, Ravens, The Wire", "population": 585708 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "va",
+      "name": "Virginia",
+      "type": "state",
+      "description": "The Old Dominion",
+      "famous_for": "Colonial history, Pentagon, NoVA tech corridor, Shenandoah, Virginia Beach",
+      "population": 8631393,
+      "color": "#6366f1",
+      "children": [
+        {
+          "id": "va-fairfax",
+          "name": "Fairfax County",
+          "type": "county",
+          "description": "Wealthiest large county in the United States",
+          "famous_for": "Pentagon adjacency, CIA headquarters, tech corridor, Tysons Corner",
+          "population": 1150309,
+          "children": [
+            { "id": "va-fairfax-tysons", "name": "Tysons", "type": "city", "incorporated": false, "description": "Unincorporated edge city and major commercial hub", "famous_for": "Tysons Corner Center (mall), tech companies, edge city urban development", "population": 25000 },
+            { "id": "va-fairfax-reston", "name": "Reston", "type": "city", "incorporated": false, "description": "Planned community and tech hub", "famous_for": "Planned community pioneer, DXC Technology, SAIC, Reston Town Center", "population": 61000 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nj",
+      "name": "New Jersey",
+      "type": "state",
+      "description": "The Garden State",
+      "famous_for": "Jersey Shore, Princeton, Atlantic City, Springsteen, NYC suburb",
+      "population": 9288994,
+      "color": "#0ea5e9",
+      "children": [
+        {
+          "id": "nj-hudson",
+          "name": "Hudson County",
+          "type": "county",
+          "description": "Most densely populated US county, across from Manhattan",
+          "famous_for": "Jersey City, Hoboken, Manhattan skyline views, PATH train",
+          "population": 724854,
+          "children": [
+            { "id": "nj-hudson-jc", "name": "Jersey City", "type": "city", "incorporated": true, "description": "The sixth borough — Manhattan across the Hudson", "famous_for": "Goldman Sachs offices, Exchange Place skyline, Liberty State Park, diverse community", "population": 292449 },
+            { "id": "nj-hudson-hoboken", "name": "Hoboken", "type": "city", "incorporated": true, "description": "Birthplace of Frank Sinatra and baseball", "famous_for": "Frank Sinatra's birthplace, first baseball game, Manhattan views, NYC commuter town", "population": 60419 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hi",
+      "name": "Hawaii",
+      "type": "state",
+      "description": "The Aloha State",
+      "famous_for": "Pearl Harbor, volcanoes, surfing, luaus, tropical paradise",
+      "population": 1455271,
+      "color": "#f472b6",
+      "children": [
+        {
+          "id": "hi-honolulu",
+          "name": "Honolulu County",
+          "type": "county",
+          "description": "Consolidated city-county on Oahu island",
+          "famous_for": "Waikiki Beach, Pearl Harbor, Diamond Head, surfing capital",
+          "population": 1016508,
+          "children": [
+            { "id": "hi-honolulu-city", "name": "Honolulu", "type": "city", "incorporated": true, "description": "Aloha — paradise capital of the Pacific", "famous_for": "Waikiki Beach, Pearl Harbor Memorial, Diamond Head, surfing, luaus, Obama's birthplace", "population": 347397 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ak",
+      "name": "Alaska",
+      "type": "state",
+      "description": "The Last Frontier",
+      "famous_for": "Northern lights, Denali, wildlife, oil pipeline, midnight sun",
+      "population": 733391,
+      "color": "#94a3b8",
+      "children": [
+        {
+          "id": "ak-anchorage",
+          "name": "Anchorage Municipality",
+          "type": "county",
+          "description": "Unified municipality containing nearly half of Alaska's population",
+          "famous_for": "Gateway to Denali, moose in the streets, midnight sun, Iditarod Trail",
+          "population": 291247,
+          "children": [
+            { "id": "ak-anchorage-city", "name": "Anchorage", "type": "city", "incorporated": true, "description": "Alaska's largest city and economic hub", "famous_for": "Iditarod race start, moose sightings downtown, aurora borealis, Denali gateway", "population": 291247 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "id",
+      "name": "Idaho",
+      "type": "state",
+      "description": "The Gem State",
+      "famous_for": "Potatoes, Sun Valley skiing, Craters of the Moon, Snake River",
+      "population": 1839106,
+      "color": "#a78bfa",
+      "children": [
+        { "id": "id-ada", "name": "Ada County", "type": "county", "description": "Most populous Idaho county", "famous_for": "Boise, Treasure Valley, tech industry growth, outdoor recreation", "population": 502985, "children": [
+          { "id": "id-ada-boise", "name": "Boise", "type": "city", "incorporated": true, "description": "City of Trees — Idaho's capital", "famous_for": "Basque community, Boise River Greenbelt, tech growth, Broncos football", "population": 235684 }
+        ]}
+      ]
+    },
+    {
+      "id": "nm",
+      "name": "New Mexico",
+      "type": "state",
+      "description": "The Land of Enchantment",
+      "famous_for": "Roswell aliens, Albuquerque balloon festival, Breaking Bad, adobe architecture",
+      "population": 2117522,
+      "color": "#fb923c",
+      "children": [
+        { "id": "nm-bernalillo", "name": "Bernalillo County", "type": "county", "description": "Most populous New Mexico county", "famous_for": "Albuquerque, Breaking Bad filming location, Balloon Fiesta, Route 66", "population": 679121, "children": [
+          { "id": "nm-bernalillo-abq", "name": "Albuquerque", "type": "city", "incorporated": true, "description": "Duke City — Balloon Capital of the World", "famous_for": "International Balloon Fiesta, Breaking Bad, Old Town, Rio Grande, green chile", "population": 564559 }
+        ]}
+      ]
+    },
+    {
+      "id": "ut",
+      "name": "Utah",
+      "type": "state",
+      "description": "The Beehive State",
+      "famous_for": "Salt Lake City, Mormon headquarters, national parks, ski resorts, Jazz",
+      "population": 3271616,
+      "color": "#f97316",
+      "children": [
+        { "id": "ut-salt-lake", "name": "Salt Lake County", "type": "county", "description": "Most populous Utah county", "famous_for": "Temple Square, 2002 Olympics, ski resorts, Jazz basketball", "population": 1185238, "children": [
+          { "id": "ut-salt-lake-city", "name": "Salt Lake City", "type": "city", "incorporated": true, "description": "Crossroads of the West — LDS Church headquarters", "famous_for": "Temple Square, 2002 Winter Olympics, Utah Jazz, ski resorts within hour, Great Salt Lake", "population": 200567 }
+        ]}
+      ]
+    },
+    {
+      "id": "ks",
+      "name": "Kansas",
+      "type": "state",
+      "description": "The Sunflower State",
+      "famous_for": "Wizard of Oz, wheat fields, Wichita aviation, Eisenhower birthplace",
+      "population": 2937880,
+      "color": "#eab308",
+      "children": [
+        { "id": "ks-sedgwick", "name": "Sedgwick County", "type": "county", "description": "Most populous Kansas county", "famous_for": "Wichita, aviation capital, Cessna, Spirit AeroSystems, BBQ", "population": 523824, "children": [
+          { "id": "ks-sedgwick-wichita", "name": "Wichita", "type": "city", "incorporated": true, "description": "Air Capital of the World", "famous_for": "Cessna, Spirit AeroSystems, Beechcraft, Pizza Hut founding location, cowboy heritage", "population": 397532 }
+        ]}
+      ]
+    },
+    {
+      "id": "la",
+      "name": "Louisiana",
+      "type": "state",
+      "description": "The Pelican State",
+      "famous_for": "Mardi Gras, jazz music birthplace, Cajun cuisine, bayous, Saints",
+      "population": 4657757,
+      "color": "#7c3aed",
+      "children": [
+        { "id": "la-orleans", "name": "Orleans Parish", "type": "county", "description": "Consolidated city-parish of New Orleans", "famous_for": "Mardi Gras, jazz, Bourbon Street, beignets, Superdome, Creole culture", "population": 383997, "children": [
+          { "id": "la-orleans-nola", "name": "New Orleans", "type": "city", "incorporated": true, "description": "The Big Easy — birthplace of jazz", "famous_for": "Mardi Gras, French Quarter, jazz music birthplace, beignets, Bourbon Street, Saints", "population": 383997 }
+        ]}
+      ]
+    },
+    {
+      "id": "sc",
+      "name": "South Carolina",
+      "type": "state",
+      "description": "The Palmetto State",
+      "famous_for": "Myrtle Beach, Fort Sumter, Charleston historic district, peaches",
+      "population": 5118425,
+      "color": "#16a34a",
+      "children": [
+        { "id": "sc-charleston", "name": "Charleston County", "type": "county", "description": "Historic Lowcountry county on the Atlantic", "famous_for": "Fort Sumter, antebellum architecture, Civil War history, foodie destination", "population": 411406, "children": [
+          { "id": "sc-charleston-city", "name": "Charleston", "type": "city", "incorporated": true, "description": "Holy City — one of America's most beautiful cities", "famous_for": "Fort Sumter, Rainbow Row, antebellum architecture, Gullah culture, culinary scene", "population": 150227 }
+        ]}
+      ]
+    },
+    {
+      "id": "ia",
+      "name": "Iowa",
+      "type": "state",
+      "description": "The Hawkeye State",
+      "famous_for": "Iowa caucuses, Field of Dreams, corn and soybeans, state fair",
+      "population": 3190369,
+      "color": "#0284c7",
+      "children": [
+        { "id": "ia-polk", "name": "Polk County", "type": "county", "description": "Most populous Iowa county, state capital home", "famous_for": "Des Moines, Iowa caucuses, insurance capital, Iowa State Fair", "population": 492401, "children": [
+          { "id": "ia-polk-des-moines", "name": "Des Moines", "type": "city", "incorporated": true, "description": "Iowa's capital and insurance industry hub", "famous_for": "Iowa caucuses, Principal Financial, John Deere nearby, Iowa State Fair", "population": 214133 }
+        ]}
+      ]
+    },
+    {
+      "id": "ct",
+      "name": "Connecticut",
+      "type": "state",
+      "description": "The Constitution State",
+      "famous_for": "Yale University, insurance capital, Mark Twain's home, submarine base",
+      "population": 3605944,
+      "color": "#0e7490",
+      "children": [
+        { "id": "ct-hartford", "name": "Hartford County", "type": "county", "description": "Most populous Connecticut county, state capital", "famous_for": "Insurance industry capital of the world, Mark Twain's Hartford home", "population": 891720, "children": [
+          { "id": "ct-hartford-city", "name": "Hartford", "type": "city", "incorporated": true, "description": "Insurance capital of the world", "famous_for": "Insurance industry, Mark Twain House, Wadsworth Atheneum, Connecticut state capital", "population": 121054 }
+        ]}
+      ]
+    },
+    {
+      "id": "ky",
+      "name": "Kentucky",
+      "type": "state",
+      "description": "The Bluegrass State",
+      "famous_for": "Kentucky Derby, bourbon whiskey, bluegrass music, horse farms, Muhammad Ali",
+      "population": 4505836,
+      "color": "#065f46",
+      "children": [
+        { "id": "ky-jefferson", "name": "Jefferson County", "type": "county", "description": "Most populous Kentucky county, consolidated with Louisville", "famous_for": "Louisville, Kentucky Derby, Churchill Downs, bourbon trail, Muhammad Ali", "population": 782969, "children": [
+          { "id": "ky-jefferson-louisville", "name": "Louisville", "type": "city", "incorporated": true, "description": "Derby City — Home of the Kentucky Derby", "famous_for": "Kentucky Derby at Churchill Downs, Louisville Slugger Museum, Muhammad Ali Center, bourbon trail", "population": 633045 }
+        ]}
+      ]
+    },
+    {
+      "id": "ok",
+      "name": "Oklahoma",
+      "type": "state",
+      "description": "The Sooner State",
+      "famous_for": "Dust Bowl history, oil industry, Route 66, Thunder basketball",
+      "population": 3959353,
+      "color": "#b91c1c",
+      "children": [
+        { "id": "ok-oklahoma", "name": "Oklahoma County", "type": "county", "description": "Most populous Oklahoma county", "famous_for": "Oklahoma City, Thunder, bombing memorial, cattle auction, Route 66", "population": 796292, "children": [
+          { "id": "ok-oklahoma-okc", "name": "Oklahoma City", "type": "city", "incorporated": true, "description": "The OKC — land run city in the Great Plains", "famous_for": "OKC Thunder, Oklahoma City National Memorial, cattle and agriculture, Route 66", "population": 695040 }
+        ]}
+      ]
+    },
+    {
+      "id": "ar",
+      "name": "Arkansas",
+      "type": "state",
+      "description": "The Natural State",
+      "famous_for": "Walmart headquarters, Hot Springs, Ozark Mountains, Johnny Cash birthplace",
+      "population": 3011524,
+      "color": "#78350f",
+      "children": [
+        { "id": "ar-pulaski", "name": "Pulaski County", "type": "county", "description": "Most populous Arkansas county, state capital home", "famous_for": "Little Rock, Central High School integration, Clinton Presidential Library", "population": 400716, "children": [
+          { "id": "ar-pulaski-lr", "name": "Little Rock", "type": "city", "incorporated": true, "description": "Arkansas capital city on the Arkansas River", "famous_for": "Little Rock Central High desegregation, Clinton Presidential Library, River Market", "population": 202591 }
+        ]}
+      ]
+    },
+    {
+      "id": "ms",
+      "name": "Mississippi",
+      "type": "state",
+      "description": "The Magnolia State",
+      "famous_for": "Mississippi River, blues music birthplace, William Faulkner, civil rights history",
+      "population": 2961279,
+      "color": "#3b0764",
+      "children": [
+        { "id": "ms-hinds", "name": "Hinds County", "type": "county", "description": "Most populous Mississippi county, state capital home", "famous_for": "Jackson, civil rights history, Medgar Evers, Farish Street blues district", "population": 231840, "children": [
+          { "id": "ms-hinds-jackson", "name": "Jackson", "type": "city", "incorporated": true, "description": "The City with Soul — Mississippi's capital", "famous_for": "Civil rights history, Medgar Evers memorial, Mississippi Museum of Natural Science, blues", "population": 153701 }
+        ]}
+      ]
+    },
+    {
+      "id": "al",
+      "name": "Alabama",
+      "type": "state",
+      "description": "The Heart of Dixie",
+      "famous_for": "Space Center Huntsville, civil rights movement, Auburn vs Alabama rivalry",
+      "population": 5024279,
+      "color": "#991b1b",
+      "children": [
+        { "id": "al-jefferson", "name": "Jefferson County", "type": "county", "description": "Most populous Alabama county", "famous_for": "Birmingham, civil rights landmarks, Vulcan statue, medical innovation", "population": 674721, "children": [
+          { "id": "al-jefferson-birmingham", "name": "Birmingham", "type": "city", "incorporated": true, "description": "The Magic City — steel and civil rights history", "famous_for": "Civil Rights Institute, Kelly Ingram Park, Vulcan statue, medical research hub", "population": 212237 }
+        ]}
+      ]
+    },
+    {
+      "id": "in",
+      "name": "Indiana",
+      "type": "state",
+      "description": "The Hoosier State",
+      "famous_for": "Indianapolis 500, Indy racing, Larry Bird, corn, Conner Prairie",
+      "population": 6785528,
+      "color": "#be185d",
+      "children": [
+        { "id": "in-marion", "name": "Marion County", "type": "county", "description": "Most populous Indiana county, consolidated with Indianapolis", "famous_for": "Indianapolis Motor Speedway, Indy 500, Pacers, NCAA HQ", "population": 977203, "children": [
+          { "id": "in-marion-indy", "name": "Indianapolis", "type": "city", "incorporated": true, "description": "Indy — Crossroads of America, racing capital", "famous_for": "Indianapolis 500, Motor Speedway, Pacers, Colts, Lucas Oil Stadium, NCAA HQ", "population": 887642 }
+        ]}
+      ]
+    },
+    {
+      "id": "ne",
+      "name": "Nebraska",
+      "type": "state",
+      "description": "The Cornhusker State",
+      "famous_for": "Omaha steaks, Warren Buffett's home, Chimney Rock, Cornhusker football",
+      "population": 1961504,
+      "color": "#ca8a04",
+      "children": [
+        { "id": "ne-douglas", "name": "Douglas County", "type": "county", "description": "Most populous Nebraska county", "famous_for": "Omaha, Warren Buffett, Berkshire Hathaway, Omaha steaks, Boys Town", "population": 571327, "children": [
+          { "id": "ne-douglas-omaha", "name": "Omaha", "type": "city", "incorporated": true, "description": "Gateway to the West — Warren Buffett's hometown", "famous_for": "Warren Buffett & Berkshire Hathaway, Omaha steaks, Henry Doorly Zoo, College World Series", "population": 486051 }
+        ]}
+      ]
+    },
+    {
+      "id": "sd",
+      "name": "South Dakota",
+      "type": "state",
+      "description": "The Mount Rushmore State",
+      "famous_for": "Mount Rushmore, Crazy Horse Memorial, Badlands, Wall Drug",
+      "population": 886667,
+      "color": "#7f1d1d",
+      "children": [
+        { "id": "sd-minnehaha", "name": "Minnehaha County", "type": "county", "description": "Most populous South Dakota county", "famous_for": "Sioux Falls, falls park, Great Plains gateway, stockyards", "population": 197214, "children": [
+          { "id": "sd-minnehaha-sf", "name": "Sioux Falls", "type": "city", "incorporated": true, "description": "Largest city in South Dakota on the Big Sioux River", "famous_for": "Falls Park quartzite falls, Denny Sanford PREMIER Center, credit card industry hub", "population": 192517 }
+        ]}
+      ]
+    },
+    {
+      "id": "nd",
+      "name": "North Dakota",
+      "type": "state",
+      "description": "The Peace Garden State",
+      "famous_for": "Theodore Roosevelt National Park, oil boom, Garrison Dam, bison herds",
+      "population": 779094,
+      "color": "#164e63",
+      "children": [
+        { "id": "nd-cass", "name": "Cass County", "type": "county", "description": "Most populous North Dakota county", "famous_for": "Fargo, NDSU Bison, Red River Valley, Fargo movie inspiration", "population": 181923, "children": [
+          { "id": "nd-cass-fargo", "name": "Fargo", "type": "city", "incorporated": true, "description": "Largest North Dakota city — Red River of the North", "famous_for": "Fargo (Coen Brothers film inspiration), NDSU Bison, Roger Maris Museum, Red River Valley", "population": 125994 }
+        ]}
+      ]
+    },
+    {
+      "id": "mt",
+      "name": "Montana",
+      "type": "state",
+      "description": "Big Sky Country",
+      "famous_for": "Yellowstone, Glacier National Park, Evel Knievel, big sky, fishing",
+      "population": 1084225,
+      "color": "#374151",
+      "children": [
+        { "id": "mt-cascade", "name": "Cascade County", "type": "county", "description": "Third most populous Montana county", "famous_for": "Great Falls, Missouri River, Malmstrom Air Force Base, C.M. Russell Museum", "population": 81327, "children": [
+          { "id": "mt-cascade-gf", "name": "Great Falls", "type": "city", "incorporated": true, "description": "Electric City on the Missouri River", "famous_for": "C.M. Russell Museum, Giant Springs, Malmstrom AFB, Lewis & Clark Trail", "population": 60442 }
+        ]}
+      ]
+    },
+    {
+      "id": "wv",
+      "name": "West Virginia",
+      "type": "state",
+      "description": "The Mountain State",
+      "famous_for": "Appalachian Mountains, coal mining history, New River Gorge, John Denver song",
+      "population": 1793716,
+      "color": "#166534",
+      "children": [
+        { "id": "wv-cabell", "name": "Cabell County", "type": "county", "description": "Second most populous West Virginia county", "famous_for": "Huntington, Marshall University, opioid crisis epicenter history", "population": 95318, "children": [
+          { "id": "wv-cabell-huntington", "name": "Huntington", "type": "city", "incorporated": true, "description": "Appalachian city on the Ohio River", "famous_for": "Marshall University, We Are Marshall story, river town culture, heritage museum", "population": 45747 }
+        ]}
+      ]
+    },
+    {
+      "id": "wy",
+      "name": "Wyoming",
+      "type": "state",
+      "description": "The Equality State",
+      "famous_for": "Yellowstone, Grand Teton, Devils Tower, rodeo, cowboys, least populous state",
+      "population": 576851,
+      "color": "#92400e",
+      "children": [
+        { "id": "wy-laramie", "name": "Laramie County", "type": "county", "description": "Most populous Wyoming county", "famous_for": "Cheyenne, Frontier Days rodeo, Wyoming state capital, F.E. Warren AFB", "population": 101206, "children": [
+          { "id": "wy-laramie-cheyenne", "name": "Cheyenne", "type": "city", "incorporated": true, "description": "Magic City of the Plains — Wyoming capital", "famous_for": "Cheyenne Frontier Days (world's largest rodeo), capitol building, Union Pacific railroad hub", "population": 65132 }
+        ]}
+      ]
+    },
+    {
+      "id": "vt",
+      "name": "Vermont",
+      "type": "state",
+      "description": "The Green Mountain State",
+      "famous_for": "Ben & Jerry's, maple syrup, fall foliage, Bernie Sanders, skiing",
+      "population": 643077,
+      "color": "#4ade80",
+      "children": [
+        { "id": "vt-chittenden", "name": "Chittenden County", "type": "county", "description": "Most populous Vermont county on Lake Champlain", "famous_for": "Burlington, University of Vermont, Ben & Jerry's nearby, craft beer, bernie", "population": 168323, "children": [
+          { "id": "vt-chittenden-burlington", "name": "Burlington", "type": "city", "incorporated": true, "description": "Queen City on Lake Champlain", "famous_for": "UVM, Ben & Jerry's founding city, Church Street Marketplace, Lake Champlain, Bernie Sanders was mayor", "population": 44743 }
+        ]}
+      ]
+    },
+    {
+      "id": "nh",
+      "name": "New Hampshire",
+      "type": "state",
+      "description": "The Granite State",
+      "famous_for": "First primary state, Mount Washington, fall foliage, Live Free or Die motto",
+      "population": 1377529,
+      "color": "#6d28d9",
+      "children": [
+        { "id": "nh-hillsborough", "name": "Hillsborough County", "type": "county", "description": "Most populous New Hampshire county", "famous_for": "Manchester, Millyard innovation district, first-in-nation primary influence", "population": 422937, "children": [
+          { "id": "nh-hillsborough-manchester", "name": "Manchester", "type": "city", "incorporated": true, "description": "Queen City of New Hampshire", "famous_for": "Millyard tech district, Hockey Wildcats, primary voting influence, historic mills", "population": 115900 }
+        ]}
+      ]
+    },
+    {
+      "id": "me",
+      "name": "Maine",
+      "type": "state",
+      "description": "The Pine Tree State",
+      "famous_for": "Lobster, lighthouses, L.L.Bean, Acadia National Park, Stephen King",
+      "population": 1362359,
+      "color": "#1d4ed8",
+      "children": [
+        { "id": "me-cumberland", "name": "Cumberland County", "type": "county", "description": "Most populous Maine county", "famous_for": "Portland, lobster capital, Old Port district, L.L.Bean proximity", "population": 303069, "children": [
+          { "id": "me-cumberland-portland", "name": "Portland", "type": "city", "incorporated": true, "description": "Maine's largest city — lobster and Old Port", "famous_for": "Lobster rolls, Old Port waterfront, Forbes top food city, lighthouses, L.L.Bean nearby", "population": 68408 }
+        ]}
+      ]
+    },
+    {
+      "id": "ri",
+      "name": "Rhode Island",
+      "type": "state",
+      "description": "The Ocean State — smallest US state",
+      "famous_for": "Newport mansions, Gilded Age history, Del's Lemonade, sailing",
+      "population": 1097379,
+      "color": "#0369a1",
+      "children": [
+        { "id": "ri-providence", "name": "Providence County", "type": "county", "description": "Most populous Rhode Island county", "famous_for": "RISD, Brown University, WaterFire, Federal Hill Italian district", "population": 660318, "children": [
+          { "id": "ri-providence-city", "name": "Providence", "type": "city", "incorporated": true, "description": "Creative capital of New England", "famous_for": "RISD, Brown University, WaterFire art installation, Federal Hill, Ivy League city", "population": 190934 }
+        ]}
+      ]
+    },
+    {
+      "id": "de",
+      "name": "Delaware",
+      "type": "state",
+      "description": "The First State — first to ratify the Constitution",
+      "famous_for": "Corporate law haven, Tax-free shopping, Biden's home state, DuPont",
+      "population": 989948,
+      "color": "#0c4a6e",
+      "children": [
+        { "id": "de-new-castle", "name": "New Castle County", "type": "county", "description": "Most populous Delaware county", "famous_for": "Wilmington, corporate law, Biden, DuPont, financial industry", "population": 570719, "children": [
+          { "id": "de-new-castle-wilmington", "name": "Wilmington", "type": "city", "incorporated": true, "description": "Chemical Capital of the World — Biden's hometown", "famous_for": "DuPont HQ, Biden's long-time home, corporate legal capital, Brandywine Valley", "population": 70166 }
+        ]}
+      ]
+    }
+  ]
+}

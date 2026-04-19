@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Administrative Hierarchy · Bridge to Bridge</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+</head>
+<body>
+
+<!-- ─── HEADER ─── -->
+<header class="header">
+  <div class="header-left">
+    <div class="logo-mark">⬡</div>
+    <div>
+      <h1 class="site-title">US Administrative Hierarchy</h1>
+      <p class="site-sub">Federal · State · County · City</p>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="search-wrap">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="text" placeholder="Search state, county or city…" autocomplete="off" />
+      <div id="searchDropdown" class="search-dropdown"></div>
+    </div>
+    <div class="legend">
+      <span class="leg-item"><span class="leg-dot fed"></span>Federal</span>
+      <span class="leg-item"><span class="leg-dot state"></span>State</span>
+      <span class="leg-item"><span class="leg-dot county"></span>County</span>
+      <span class="leg-item"><span class="leg-dot city"></span>City</span>
+    </div>
+  </div>
+</header>
+
+<!-- ─── MAIN CANVAS ─── -->
+<main class="canvas-wrap" id="canvasWrap">
+  <div id="tooltip" class="tooltip" style="opacity:0"></div>
+  <svg id="tree-svg">
+    <defs>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+        <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <filter id="glow-strong">
+        <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+        <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <g id="root-g"></g>
+  </svg>
+</main>
+
+<!-- ─── DRAWER ─── -->
+<aside id="drawer" class="drawer">
+  <button class="drawer-close" id="drawerClose">✕</button>
+  <div class="drawer-badge" id="drawerBadge"></div>
+  <h2 class="drawer-name" id="drawerName"></h2>
+  <p class="drawer-desc" id="drawerDesc"></p>
+  <div class="drawer-stat-grid">
+    <div class="drawer-stat">
+      <span class="drawer-stat-label">Population</span>
+      <span class="drawer-stat-value" id="drawerPop"></span>
+    </div>
+    <div class="drawer-stat">
+      <span class="drawer-stat-label">Type</span>
+      <span class="drawer-stat-value" id="drawerType"></span>
+    </div>
+    <div class="drawer-stat">
+      <span class="drawer-stat-label">Status</span>
+      <span class="drawer-stat-value" id="drawerStatus"></span>
+    </div>
+    <div class="drawer-stat">
+      <span class="drawer-stat-label">Children</span>
+      <span class="drawer-stat-value" id="drawerChildren"></span>
+    </div>
+  </div>
+  <div class="drawer-famous">
+    <p class="famous-label">⭐ Famous For</p>
+    <p class="famous-text" id="drawerFamous"></p>
+  </div>
+  <div class="drawer-path" id="drawerPath"></div>
+  <div class="drawer-hint">
+    <p>Click a node to explore · Scroll to zoom · Drag to pan</p>
+  </div>
+</aside>
+
+<!-- ─── CONTROLS ─── -->
+<div class="float-controls">
+  <button class="ctrl-btn" id="btnReset" title="Reset View">⟳</button>
+  <button class="ctrl-btn" id="btnZoomIn" title="Zoom In">+</button>
+  <button class="ctrl-btn" id="btnZoomOut" title="Zoom Out">−</button>
+  <button class="ctrl-btn" id="btnCollapseAll" title="Collapse All">⊟</button>
+</div>
+
+<!-- ─── STATS BAR ─── -->
+<div class="stats-bar">
+  <span id="statNodes">Nodes: 0</span>
+  <span id="statDepth">Depth: 0</span>
+  <span id="statSelected">Selected: —</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
